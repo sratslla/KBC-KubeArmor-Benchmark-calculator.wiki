@@ -1,6 +1,6 @@
 ## CLI Tool Output
 NAME                                                  STATUS   ROLES    AGE   VERSION               INTERNAL-IP   EXTERNAL-IP      OS-IMAGE                             KERNEL-VERSION   CONTAINER-RUNTIME
-gke-example-cluster-terraform-2024060-db6284ed-6m3s   Ready    <none>   9s    v1.28.9-gke.1000000   10.128.0.55   34.171.32.168    Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
-gke-example-cluster-terraform-2024060-db6284ed-fnc0   Ready    <none>   10s   v1.28.9-gke.1000000   10.128.0.56   35.238.192.233   Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
-gke-example-cluster-terraform-2024060-db6284ed-sqqs   Ready    <none>   11s   v1.28.9-gke.1000000   10.128.0.57   35.239.57.34     Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
-gke-example-cluster-terraform-2024060-ec7bff53-0ql2   Ready    <none>   11s   v1.28.9-gke.1000000   10.128.0.54   34.171.68.5      Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
+gke-example-cluster-terraform-2024061-a041b7a5-0j6d   Ready    <none>   17s   v1.29.4-gke.1043002   10.128.0.10   104.154.50.89    Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
+gke-example-cluster-terraform-2024061-a041b7a5-8w1l   Ready    <none>   19s   v1.29.4-gke.1043002   10.128.0.9    34.172.147.27    Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
+gke-example-cluster-terraform-2024061-a041b7a5-xccg   Ready    <none>   15s   v1.29.4-gke.1043002   10.128.0.12   34.135.139.186   Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
+gke-example-cluster-terraform-2024061-b46ce3f7-ng6t   Ready    <none>   19s   v1.29.4-gke.1043002   10.128.0.11   34.46.67.9       Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
