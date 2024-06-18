@@ -1,6 +1,6 @@
 ## CLI Tool Output
-NAME                                                  STATUS   ROLES    AGE   VERSION               INTERNAL-IP   EXTERNAL-IP      OS-IMAGE                             KERNEL-VERSION   CONTAINER-RUNTIME
-gke-example-cluster-terraform-2024061-a041b7a5-0j6d   Ready    <none>   17s   v1.29.4-gke.1043002   10.128.0.10   104.154.50.89    Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
-gke-example-cluster-terraform-2024061-a041b7a5-8w1l   Ready    <none>   19s   v1.29.4-gke.1043002   10.128.0.9    34.172.147.27    Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
-gke-example-cluster-terraform-2024061-a041b7a5-xccg   Ready    <none>   15s   v1.29.4-gke.1043002   10.128.0.12   34.135.139.186   Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
-gke-example-cluster-terraform-2024061-b46ce3f7-ng6t   Ready    <none>   19s   v1.29.4-gke.1043002   10.128.0.11   34.46.67.9       Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
+NAME                                                  STATUS   ROLES    AGE   VERSION               INTERNAL-IP   EXTERNAL-IP     OS-IMAGE                             KERNEL-VERSION   CONTAINER-RUNTIME
+gke-example-cluster-terraform-2024061-37cb70e5-08sj   Ready    <none>   16s   v1.29.4-gke.1043002   10.128.0.27   34.42.146.151   Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
+gke-example-cluster-terraform-2024061-d56b2a50-8sc8   Ready    <none>   14s   v1.29.4-gke.1043002   10.128.0.30   34.29.176.144   Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
+gke-example-cluster-terraform-2024061-d56b2a50-h1r9   Ready    <none>   12s   v1.29.4-gke.1043002   10.128.0.28   35.222.20.116   Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
+gke-example-cluster-terraform-2024061-d56b2a50-r5mm   Ready    <none>   7s    v1.29.4-gke.1043002   10.128.0.29   104.198.60.37   Container-Optimized OS from Google   6.1.75+          containerd://1.7.13
